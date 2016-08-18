@@ -1,17 +1,1 @@
-Welcome to the FRUS-TEI wiki!
-
-This wiki houses instructions for:
-
-1. [Reviewing FRUS TEI files](reviewing-frus-tei)
-1. [Setting up a history.state.gov development environment](setup) on your computer. **Note**: [Revised version for hsg3](Setup-hsg3). 
-1. [Using version control with history.state.gov data](version-control)
-1. [Bookmarklets](bookmarklets): for your browser's bookmarks bar, to quickly switch between preview and live site 
-1. [Ebooks](ebooks): generating, reviewing, and publishing
-1. [Preparing volumes for digitization](preparing-volumes-for-digitization): Preparing images, shell files
-1. [FRUS quarterly releases](quarterly-releases): Steps in preparing quarterly releases
-1. [Converting files to XML](converting-files-to-xml): How to convert Word, PDF, and other Office files to XML
-
-Other useful links:
-
-1. [FRUS TEI Guidelines](http://static.history.state.gov/temp/frus-tei-guidelines.html)
-1. [FRUS TEI GitHub Repository, including schema](https://github.com/historyatstate/frus)
+This page has been moved to https://github.com/HistoryAtState/hsg-project/wiki.
